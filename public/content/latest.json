@@ -1,6 +1,6 @@
 {
- "fetchedAt": "2026-11-23T02:19:43.772Z",
- "fetchedDate": "2026年11月23日",
+ "fetchedAt": "2026-11-30T03:10:39.627Z",
+ "fetchedDate": "2026年11月30日",
  "source": "PubMed（米国国立医学図書館）",
  "topics": {
   "plan/ob": {
@@ -544,11 +544,11 @@
      "isNew": false
     },
     {
-     "id": "42675950",
-     "title": "Vitamin D Status and Supplementation in Lumbar Spinal Fusion: A Systematic Review and Meta-Analysis of Radiographic and Clinical Outcomes.",
-     "journal": "J Musculoskelet Neuronal Interact",
-     "date": "2026 Sep 1",
-     "isNew": false
+     "id": "43104423",
+     "title": "Vitamin D supplementation reduces insulin requirements in children and adolescents with type 1 diabetes: a systematic review and meta-analysis of randomized trials.",
+     "journal": "BMC Endocr Disord",
+     "date": "2026 Sep 4",
+     "isNew": true
     }
    ]
   },
@@ -1659,6 +1659,13 @@
      "isNew": false
     },
     {
+     "id": "43080240",
+     "title": "Exercise interventions for glycemic control in adults with type 2 diabetes mellitus: a three-level meta-analysis with exploratory machine-learning analysis.",
+     "journal": "Front Endocrinol (Lausanne)",
+     "date": "2026",
+     "isNew": true
+    },
+    {
      "id": "42973264",
      "title": "Effect of Exercise Interventions on Sarcopenia-Related Outcomes in Older Adults With Type 2 Diabetes: A Systematic Review and Meta-Analysis.",
      "journal": "Geriatr Gerontol Int",
@@ -1698,13 +1705,6 @@
      "title": "Optimal time window of postprandial exercise in middle-aged and older adults with type 2 diabetes mellitus: a systematic review and meta-analysis.",
      "journal": "BMC Endocr Disord",
      "date": "2026 Aug 7",
-     "isNew": false
-    },
-    {
-     "id": "42341882",
-     "title": "Effects of different exercise modalities and doses on glycated hemoglobin in patients with type 2 diabetes mellitus and overweight or obesity: a systematic review and Bayesian multilevel network meta-analysis.",
-     "journal": "Diabetes Res Clin Pract",
-     "date": "2026 Aug",
      "isNew": false
     }
    ]
@@ -1835,6 +1835,13 @@
    "label": "骨粗鬆症の運動・栄養",
    "list": [
     {
+     "id": "43101084",
+     "title": "Effects of aerobic, resistance, and combined exercise on postmenopausal women with osteopenia or osteoporosis: a systematic review and network meta-analysis.",
+     "journal": "Front Public Health",
+     "date": "2026",
+     "isNew": true
+    },
+    {
      "id": "42607637",
      "title": "Effects of exercise on balance function in people with osteoporosis: A systematic review and meta-analysis of randomized controlled trials.",
      "journal": "Public Health",
@@ -1881,13 +1888,6 @@
      "title": "Effect of exercise intervention on health-related quality of life in middle-aged and older people with osteoporosis: a systematic review and meta-analysis.",
      "journal": "PeerJ",
      "date": "2025",
-     "isNew": false
-    },
-    {
-     "id": "39578911",
-     "title": "Efficacy of traditional Chinese exercise on postmenopausal osteoporosis: a systematic review and meta-analysis.",
-     "journal": "J Orthop Surg Res",
-     "date": "2024 Nov 22",
      "isNew": false
     }
    ]
