@@ -1,6 +1,6 @@
 {
- "fetchedAt": "2026-12-07T03:02:19.745Z",
- "fetchedDate": "2026年12月7日",
+ "fetchedAt": "2026-12-14T09:52:48.694Z",
+ "fetchedDate": "2026年12月14日",
  "source": "PubMed（米国国立医学図書館）",
  "topics": {
   "plan/ob": {
@@ -11,14 +11,14 @@
      "title": "A higher dietary protein intake preserves fat-free mass during energy restriction-induced weight loss in individuals with overweight or obesity: a systematic review, meta-analysis, and meta-regression.",
      "journal": "Am J Clin Nutr",
      "date": "2026 Dec",
-     "isNew": true
+     "isNew": false
     },
     {
      "id": "42668312",
      "title": "Effects of subcutaneous semaglutide on weight loss and inflammatory markers in adults with overweight or obesity without diabetes: a systematic review and meta-analysis.",
      "journal": "Int J Obes (Lond)",
      "date": "2026 Nov",
-     "isNew": true
+     "isNew": false
     },
     {
      "id": "42670242",
@@ -72,6 +72,13 @@
      "title": "Effects of a Low-Carbohydrate Diet Combined With Exercise on HbA1c in Adults With Type 2 Diabetes: A Bayesian Multilevel Network and Dose-Response Meta-Analysis.",
      "journal": "Diabetes Obes Metab",
      "date": "2027 Jan",
+     "isNew": false
+    },
+    {
+     "id": "42843768",
+     "title": "Glycaemic remission in type 2 diabetes and subsequent microvascular and macrovascular outcomes: a systematic review and meta-analysis.",
+     "journal": "Diabetes Res Clin Pract",
+     "date": "2026 Dec",
      "isNew": true
     },
     {
@@ -114,13 +121,6 @@
      "title": "Efficacy of a low-carbohydrate diet combined with exercise on glycemic control and metabolic health in type 2 diabetes mellitus: A systematic review and meta-analysis.",
      "journal": "Diabetes Obes Metab",
      "date": "2026 Mar",
-     "isNew": false
-    },
-    {
-     "id": "41664973",
-     "title": "Effectiveness of diet-combined exercise interventions for glycemic control in patients with type 2 diabetes: a meta-analysis of randomized controlled trials.",
-     "journal": "J Sports Med Phys Fitness",
-     "date": "2026 Feb",
      "isNew": false
     }
    ]
@@ -377,7 +377,7 @@
      "title": "A higher dietary protein intake preserves fat-free mass during energy restriction-induced weight loss in individuals with overweight or obesity: a systematic review, meta-analysis, and meta-regression.",
      "journal": "Am J Clin Nutr",
      "date": "2026 Dec",
-     "isNew": true
+     "isNew": false
     },
     {
      "id": "42105861",
@@ -495,11 +495,25 @@
    "label": "ビタミンD",
    "list": [
     {
+     "id": "42778435",
+     "title": "Vitamin D and probiotic/synbiotic co-supplementation in cardiometabolic disorders: a systematic review and meta-analysis targeting the gut-immune-metabolic axis.",
+     "journal": "Nutr Metab Cardiovasc Dis",
+     "date": "2027 Jan",
+     "isNew": true
+    },
+    {
+     "id": "43171038",
+     "title": "Vitamin D supplementation in critically Ill patients with sepsis and septic shock: a systematic review and meta-analysis of randomized controlled trials.",
+     "journal": "Daru",
+     "date": "2026 Dec 11",
+     "isNew": true
+    },
+    {
      "id": "42815577",
      "title": "Effect of vitamin D supplementation on bone health in Black, Asian and other non-White ethnic adults: a systematic review and meta-analysis.",
      "journal": "Am J Clin Nutr",
      "date": "2026 Dec",
-     "isNew": true
+     "isNew": false
     },
     {
      "id": "41475020",
@@ -527,27 +541,13 @@
      "title": "Effect of vitamin D supplementation on serum vitamin D levels and health outcomes in pediatric population with obesity/overweight: a systematic review and meta-analysis.",
      "journal": "Int J Obes (Lond)",
      "date": "2026 Nov",
-     "isNew": true
+     "isNew": false
     },
     {
      "id": "42823826",
      "title": "Vitamin D Supplementation and Mortality in the Elderly: A Review of a Meta-Analysis of Randomized Controlled Trials Using the REB Method.",
      "journal": "Fundam Clin Pharmacol",
      "date": "2026 Nov",
-     "isNew": false
-    },
-    {
-     "id": "43030176",
-     "title": "Effects of Oral Vitamin D Supplementation on Physical Performance in Combat-Sport Athletes: A Systematic Review of Randomized Placebo-Controlled Trials.",
-     "journal": "Nutrients",
-     "date": "2026 Oct 28",
-     "isNew": false
-    },
-    {
-     "id": "42226400",
-     "title": "Impact of vitamin D supplementation and status on seizure frequency and quality of life in drug-resistant epilepsy: A systematic review and meta-analysis.",
-     "journal": "Epileptic Disord",
-     "date": "2026 Oct",
      "isNew": false
     }
    ]
@@ -621,7 +621,7 @@
      "title": "A higher dietary protein intake preserves fat-free mass during energy restriction-induced weight loss in individuals with overweight or obesity: a systematic review, meta-analysis, and meta-regression.",
      "journal": "Am J Clin Nutr",
      "date": "2026 Dec",
-     "isNew": true
+     "isNew": false
     },
     {
      "id": "42043636",
@@ -861,6 +861,13 @@
    "label": "人工甘味料",
    "list": [
     {
+     "id": "42874963",
+     "title": "Neuroimaging insights into the effects of non-nutritive sweeteners on appetite regulation: A systematic review.",
+     "journal": "Appetite",
+     "date": "2027 Feb 1",
+     "isNew": true
+    },
+    {
      "id": "40668953",
      "title": "Effects of Non-Nutritive Sweeteners on Weight Loss and Maintenance, Metabolic Improvement, and Appetite Regulation in Weight Management Programs: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
      "journal": "Nutr Rev",
@@ -908,19 +915,19 @@
      "journal": "Lancet Glob Health",
      "date": "2023 Mar",
      "isNew": false
-    },
-    {
-     "id": "33007961",
-     "title": "How Does Our Brain Process Sugars and Non-Nutritive Sweeteners Differently: A Systematic Review on Functional Magnetic Resonance Imaging Studies.",
-     "journal": "Nutrients",
-     "date": "2020 Sep 30",
-     "isNew": false
     }
    ]
   },
   "add/up": {
    "label": "超加工食品",
    "list": [
+    {
+     "id": "43170466",
+     "title": "Taxation of ultra-processed food for reducing consumption and preventing obesity and related metabolic outcomes in the general population.",
+     "journal": "Cochrane Database Syst Rev",
+     "date": "2026 Dec 11",
+     "isNew": true
+    },
     {
      "id": "42048517",
      "title": "Associations Between Ultra-Processed Food (UPF) Consumption and Weight Change and Obesity Risk Among Consumers of Plant-Based Diets: A Systematic Review.",
@@ -968,13 +975,6 @@
      "title": "Impact of ultra-processed foods consumption on the burden of obesity and type 2 diabetes in Belgium: a comparative risk assessment.",
      "journal": "BMC Public Health",
      "date": "2025 Mar 22",
-     "isNew": false
-    },
-    {
-     "id": "40033461",
-     "title": "Ultra-processed foods and risk of all-cause mortality: an updated systematic review and dose-response meta-analysis of prospective cohort studies.",
-     "journal": "Syst Rev",
-     "date": "2025 Mar 3",
      "isNew": false
     }
    ]
@@ -1325,7 +1325,7 @@
      "title": "A higher dietary protein intake preserves fat-free mass during energy restriction-induced weight loss in individuals with overweight or obesity: a systematic review, meta-analysis, and meta-regression.",
      "journal": "Am J Clin Nutr",
      "date": "2026 Dec",
-     "isNew": true
+     "isNew": false
     },
     {
      "id": "42043636",
@@ -1656,6 +1656,20 @@
      "title": "Effects of a Low-Carbohydrate Diet Combined With Exercise on HbA1c in Adults With Type 2 Diabetes: A Bayesian Multilevel Network and Dose-Response Meta-Analysis.",
      "journal": "Diabetes Obes Metab",
      "date": "2027 Jan",
+     "isNew": false
+    },
+    {
+     "id": "43138251",
+     "title": "Effects of different exercise modalities on CRP-related inflammatory biomarkers in patients with type 2 diabetes mellitus: A systematic review, network meta-analysis, and dose-response meta-analysis.",
+     "journal": "PLoS One",
+     "date": "2026",
+     "isNew": true
+    },
+    {
+     "id": "42474912",
+     "title": "Effect of acute postprandial exercise on continuous glucose monitoring outcomes in type 2 diabetes: A systematic review and meta-analysis of crossover trials.",
+     "journal": "Rev Endocr Metab Disord",
+     "date": "2026 Dec",
      "isNew": true
     },
     {
@@ -1692,26 +1706,19 @@
      "journal": "Diabetes Res Clin Pract",
      "date": "2026 Oct",
      "isNew": false
-    },
-    {
-     "id": "42425327",
-     "title": "Exercise training for executive function in type 2 diabetes: A systematic review and practice implications.",
-     "journal": "Diabetes Res Clin Pract",
-     "date": "2026 Sep",
-     "isNew": false
-    },
-    {
-     "id": "42712444",
-     "title": "Exercise modalities for adults with type 2 diabetes mellitus and obesity: comparative effects on visceral fat, metabolism, and inflammatory markers from a network meta-analysis.",
-     "journal": "Front Immunol",
-     "date": "2026",
-     "isNew": false
     }
    ]
   },
   "trainer/htn": {
    "label": "高血圧の食事・運動",
    "list": [
+    {
+     "id": "42710170",
+     "title": "Comparative effectiveness of exercise modalities for gestational blood pressure and gestational hypertension: A network meta-analysis of randomized trials.",
+     "journal": "Pregnancy Hypertens",
+     "date": "2026 Dec",
+     "isNew": true
+    },
     {
      "id": "42887271",
      "title": "Optimal exercise modalities and doses for blood pressure management in adults with prehypertension and hypertension: A systematic review and Bayesian network meta-analysis.",
@@ -1759,13 +1766,6 @@
      "title": "Optimal Exercise Modalities and Dosages for Blood Pressure Reduction in Adults With Prehypertension and Established Hypertension: A Network Meta-Analysis and Dose-Response Relationship Study.",
      "journal": "J Am Heart Assoc",
      "date": "2026 May 19",
-     "isNew": false
-    },
-    {
-     "id": "42465835",
-     "title": "Effectiveness of combined exercise training for hypertension management: a systematic review and meta-analysis of randomized controlled trials.",
-     "journal": "Pan Afr Med J",
-     "date": "2026",
      "isNew": false
     }
    ]
